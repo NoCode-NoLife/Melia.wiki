@@ -43,7 +43,7 @@ Save and close database.conf.
 
 Open the file Melia.sln in the melia folder in Visual Studio. Under the Build Menu, select Build or simply hit F6 (F7 in the Express version). Melia should compile automatically, you don't need to do anything else with the source code.
 
-Once you have finished compiling, simply open start_servers.bat and your server should be running.
+Once you have finished compiling, simply open start-all.bat and your server should be running.
 
 ## Connecting to a Melia Server
 
