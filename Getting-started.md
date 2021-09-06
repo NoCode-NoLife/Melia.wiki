@@ -7,17 +7,17 @@ e.g. [MySQL Server Community Edition](http://dev.mysql.com/downloads/mysql/) or 
 * A MySQL management software,  
   e.g. [HeidiSQL](http://www.heidisql.com/)
 * [Git](http://git-scm.com/downloads) (optional)
-* [Microsoft Visual Studio 2013+](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs#d-express-windows-desktop)
+* [Microsoft Visual Studio 2017+](https://visualstudio.microsoft.com/vs/community/)
 
 ### Obtaining the source code
 
 The easiest way to download the source code is to head over to [GitHub](https://github.com/aura-project/melia) and click the "Download ZIP" button on the repository's page.
 
-Alternatively you can use git, a command line tool to manage git repositories. The advantage is that updating is a little easier, because you don't have to re-download the Zip file, merge the new and the old files, etc.
+Alternatively you can use git, a command line tool for managing Git repositories. The advantage is that updating is a little easier, because you don't have to re-download the Zip file, merge the new and the old files, etc.
 
-To download the source code with git, install it, open the Command Prompt (Windows key + R, type "cmd" and press "OK"), navigate to the directory you want to download Melia to by using the "cd" command (change directory) and in there type
+To download the source code with git, install it, open the Command Prompt (Windows key + R, type "cmd" and press "OK"), navigate to the directory you want to download Melia to by using the "cd" command (change directory) and in there type:
 ```
-git clone https://github.com/aura-project/melia.git
+git clone https://github.com/NoCode-NoLife/melia.git
 ```
 This will download a copy of the repository into the current folder, into a sub-folder called "melia".
 
@@ -29,7 +29,7 @@ instead. This will "pull" the latest changes from the online repository.
 
 ### Setting up the database
 
-Once you've obtained a copy of the Melia source, you must set up your database. Download MySQL or MariaDB and follow the instructions during the setup. Afterwards, open `<melia directory>/sql/main.sql` in your query browser (e.g. HeideSQL) *and run it*, to create the basic structure for Melia.
+Once you've obtained a copy of the Melia source code, you must set up your database. Download MySQL or MariaDB and follow the instructions during the setup. Afterwards, open `<melia directory>/sql/main.sql` in your query browser (e.g. HeideSQL) *and run it*, to create the basic structure for Melia.
 
 Then, navigate to `user/conf/` and create a file called database.conf.
 Put the following into the file, with your username and password:
@@ -41,9 +41,9 @@ Save and close database.conf.
 
 ### Compiling
 
-Open the file Melia.sln in the melia folder in Visual Studio. Under the Build Menu, select Build or simply hit F6 (F7 in the Express version). Melia should compile automatically, you don't need to do anything else with the source code.
+Open the file Melia.sln in the melia folder in Visual Studio. Under the Build Menu, select Build or simply hit F6. Melia should compile automatically, you don't need to do anything else with the source code.
 
-Once you have finished compiling, simply open start-all.bat and your server should be running.
+Once you have finished compiling, simply launch start-all.bat and your server should be running.
 
 ## Connecting to a Melia Server
 
