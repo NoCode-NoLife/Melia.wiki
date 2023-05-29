@@ -52,7 +52,7 @@ To connect to a server other than the official one, you need to modify the clien
 Change "ServerListURL" to point to the server list XML, and "StaticConfigURL" to the folder that contains the static_Config.txt. For example, if you're running Melia's web server on port 8080 your settings might look like this:
 
 ```xml
-<GameOption ServerListURL="http://127.0.0.1:8080/toslive/patch/serverlist.cs" StaticConfigURL="http://127.0.0.1:8080/toslive/patch/"
+<GameOption ServerListURL="http://127.0.0.1:8080/toslive/patch/serverlist.xml" StaticConfigURL="http://127.0.0.1:8080/toslive/patch/"
 ```
 
 Once you have modified your client.xml, you can start the client.
